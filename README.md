@@ -8,7 +8,7 @@ Bilkul `arth-posting-software-updates` repo jaisa system hai.
 - `update.json` — update ki jaankari (version, download link, notes, sha256).
   Software launch par + har 30 minute mein ye file check karta hai:
   `https://raw.githubusercontent.com/Arthpateriya456/arth-video-download-updates/main/update.json`
-- `arth-video-download-update-v1.1.0.zip` — chhota update package
+- `arth-video-download-update-v1.1.1.zip` — chhota update package
   (sirf `resources/app.asar`). Software ise download karke sha256 verify
   karta hai, phir band hokar update lagata hai aur apne aap on ho jata hai.
 
@@ -29,6 +29,8 @@ to poora naya software dena padega (update zip sirf code badalta hai).
 
 ## Abhi wala version
 
+v1.1.1 — lambe-naam (Windows long-path) fix: Facebook reels ke lambe
+hashtag wale naam se file hi nahi ban pa rahi thi (292-char path).
+Ab naam budget se chhota + saaf (hashtags/stats hatakar), long-path par
+chhote naam se auto-retry, aur Failed page par RETRY ALL button.
 v1.1.0 — channel folder system + team update system.
-(v1.0.2 mein updater nahi tha, isliye v1.1.0 ek baar poora download karna
-pada — uske baad updates yahin se aayenge.)

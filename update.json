@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-video-download-updates/main/arth-video-download-update-v1.4.1.zip",
-  "notes": "Naya Welcome feature dost 🎉 Update ke baad software ek baar tumhara naam puchega — naam dalte hi tumhare naam se bada Welcome hoga. Dashboard aur sidebar mein bhi tumhara naam dikhega, aur General Settings se naam kabhi bhi badal sakte ho. Baaki sab cheezein waise ki waisi hain.",
-  "sha256": "df9c1300850c4c08af2e361815bba97c75a59cf5f4c1eca0cfe1d04ddf727489"
+  "version": "1.5.0",
+  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-video-download-updates/main/arth-video-download-update-v1.5.0.zip",
+  "notes": "Naya Device Lock dost 📱 Ab ek key sirf ek hi device (PC) mein chalegi — pehli baar key dalne par wo usi PC se bandh jayegi, dusre PC mein wahi key nahi chalegi. Pehli activation ke liye internet chahiye hoga. PC badlo to admin se Device Reset karwana. Baaki sab cheezein waise ki waisi hain.",
+  "sha256": "7611b1625f292e0272dcb7f00830cbd5c93f90de7293c5001f49967abf45a00f"
 }

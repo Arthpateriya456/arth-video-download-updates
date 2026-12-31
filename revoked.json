@@ -1,11 +1,13 @@
 {
   "revokedSerials": [
+    200003,
     200002,
     200001
   ],
   "revokedKeyHashes": [
+    "8c6d6335f5a3ddc3e30c74c3de3e0b14cc8d1d708af1c69b1878aed726bbbea6",
     "9d70a96a541ec9188d08c3627eb6c93dcfc3ee44a8a2d4639ce0c60d7a7853ad",
     "0f2dea4fc42f6fc128338e7767fd0083ded16b417d0cdec07394720daee61030"
   ],
-  "updatedAt": "2026-12-31T08:25:52.524Z"
+  "updatedAt": "2026-12-31T10:51:00.000Z"
 }

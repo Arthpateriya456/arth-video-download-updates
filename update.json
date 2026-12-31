@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-video-download-updates/main/arth-video-download-update-v1.3.1.zip",
-  "notes": "Update system ka sudhaar hai dost — ab update ke time koi kaali command screen nahi khulegi, aur software band hokar update lagne ke baad apne aap dobara on ho jayega. Channel Download aur baaki sab cheezein waise ki waisi hain.",
-  "sha256": "2b5d36691ee0b8c6e4df04dfb03c938dcb35ecd172900731d49b3332ba5027db"
+  "version": "1.4.0",
+  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-video-download-updates/main/arth-video-download-update-v1.4.0.zip",
+  "notes": "Naya feature dost — ab videos seedha Google Drive folder mein save hongi! Bulk/Channel Download mein \"Google Drive folder\" chuno, folder ki link dalo, download ke baad videos apne aap Drive par chali jayengi (channel subfolder, 1.mp4/2.mp4 numbering). Pehli baar API Settings mein Google Account connect karna hoga — login Google ke official page par hoga. Baaki sab cheezein waise ki waisi hain.",
+  "sha256": "5d994d93239de11390a1e892d05ff423e1c411284f5fc29b6b56cf923d687608"
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-video-download-updates/main/arth-video-download-update-v1.5.0.zip",
-  "notes": "Naya Device Lock dost 📱 Ab ek key sirf ek hi device (PC) mein chalegi — pehli baar key dalne par wo usi PC se bandh jayegi, dusre PC mein wahi key nahi chalegi. Pehli activation ke liye internet chahiye hoga. PC badlo to admin se Device Reset karwana. Baaki sab cheezein waise ki waisi hain.",
-  "sha256": "7611b1625f292e0272dcb7f00830cbd5c93f90de7293c5001f49967abf45a00f"
+  "version": "1.6.0",
+  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-video-download-updates/main/arth-video-download-update-v1.6.0.zip",
+  "notes": "Naya Device Code wala system dost 📱 Ab har PC ka apna Device Code screen par dikhega — key lene ke liye apna Device Code admin ko bhejo, admin tumhare PC ke liye khaas key banakar dega. Wo key sirf tumhare PC mein chalegi, dusre PC mein nahi. Activation ke liye internet bhi nahi chahiye. Purani key walon ki key waise hi chalti rahegi. Baaki sab cheezein waise ki waisi hain.",
+  "sha256": "27f09d37934197d91581f2620da0b0eccaea76114bc2b6a8e5784ac06e5fcd7f"
 }
